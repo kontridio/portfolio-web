@@ -7,49 +7,57 @@
     <title>Portfolio</title>
 
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/contacts.css"> 
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/contacts.css">
 </head>
 
 <body>
     <div class="row">
-        <div class="col-md-5">
-            <header class="text-white py-3 sticky-top d-flex flex-column pr-5">
-                <h1>Tomáš Liška</h1>
-                <nav class="container navbar navbar-expand-lg navbar-dark ml-5">
+        <div class="col-md-4">
+            <header class="text-white sticky-top d-flex flex-column align-items-start mt-3">
+                <div>
+                    <a href="home.html"><img class="rottimg" src="img/rott.w.webp" alt="rott"></a>
+                </div>
+                <nav class="navbar navbar-expand-lg navbar-dark pb-5 mb-5">
                     <div class="navbar-nav" id="navbarNav">
                         <ul class="navbar-nav ml-auto">
-                            <li class="nav-item"><a class="nav-link" href="welcome.html"></a></li>
-                            <li class="nav-item dropdown dropleft">
-                                <a class="nav-link dropdown-toggle" href="#" id="dropleftMenu" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                    Práce
-                                </a>
-                                <div class="dropdown-menu" aria-labelledby="dropleftMenu">
-                                    <a class="dropdown-item" href="home.html">Fotky</a>
-                                    <a class="dropdown-item" href="video.html">Video</a>
-                                </div>
-                            </li>
-                            <li class="nav-item"><a class="nav-link" href="about.html">O mě</a></li>
+                            <li class="nav-item nav-placeholder"><a class="nav-link" href="welcome.html"></a></li>
+                            <li class="nav-item"><a class="nav-link" href="home.html">Portfolio</a></li>
+                            <li class="nav-item"><span class="nav-link" aria-disabled="true">O.mě</span></li>
                             <li class="nav-item"><a class="nav-link" href="contact.html">Kontakty</a></li>
                         </ul>
                     </div>
                 </nav>
             </header>
-            <div class="text-white ml-5 pl-5">
-                <h2>
-                    O mě
-                </h2>
-                <p>
-                    K mé tvorbě video editů přidávám i ukázku z mých pokusů o focení.
-                    Edituji asi 4 roky a focením se bavím poslední rok, z koníčku se snažím 
-                    udělat něco víc.
-                </p>
-            </div>
-            <div>
+        </div>
+        <div class="col-md-7 mt-5 panel-column">
+            <div class="row">
+                <div class="col-12">
+                    <div>
+                        <img class="profil" src="img/tom.webp" alt="Tomáš Liška">
+                    </div>
+                </div>
+                <div class="col-12 about">
+                    <div class="text-white ml-5 pl-5 mx-auto pr-5">
+                        <h2>
+                            O mě
+                        </h2>
+                        <p>
+                            Jsem studentem oboru Kamera, střih a digitalnání postprodukce na vysoké škole
+                            a mým koníčkem je umělecká fotografie.<br> Primárně fotím lidi, takže pokud se ti líbí
+                            můj styl focneí a chtěl by jsi<br> vyfotit portréty, fashion, hudební přebaly, videoklip nebo se chtěl 
+                            jen stát mým modelem/modelkou, tak budu velice rád když mě kontaktuješ.
+                        </p>
+                    </div>
+                </div>
+
             </div>
         </div>
     </div>
-    <footer class="text-left py-3 fixed-bottom ml-3">
+    <footer class="text-white text-left py-3 fixed-bottom ml-3">
         <p class="konec">&copy; 2024 Tomáš Liška</p>
     </footer>
 
@@ -58,6 +66,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/disable-image-actions.js"></script>
 </body>
 
 </html>

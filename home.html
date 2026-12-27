@@ -7,56 +7,71 @@
     <title>Portfolio</title>
 
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
+
 <body>
+    <div id="intro-screen">
+        <a href="home.html"><img src="img/rott.w.webp" alt="Logo" class="intro-logo"></a>
+    </div>
+
     <div class="row">
         <div class="col-md-4">
-            <p class="rott"></p>
-            <header class="text-white py-3 sticky-top d-flex flex-column pr-5">
-                <h1>Tomáš Liška</h1>
-                <nav class="container navbar navbar-expand-lg navbar-dark ml-5">
+
+            <header class="text-white sticky-top d-flex flex-column align-items-start mt-3">
+                <div>
+                    <a href="home.html"><img class="rottimg" src="img/rott.w.webp" alt="rott"></a>
+                </div>
+                <nav class="navbar navbar-expand-lg navbar-dark pb-5 mb-5">
                     <div class="navbar-nav" id="navbarNav">
                         <ul class="navbar-nav ml-auto">
                             <li class="nav-item"><a class="nav-link" href="welcome.html"></a></li>
                             <li class="nav-item dropdown dropleft">
-                                <a class="nav-link dropdown-toggle" href="#" id="dropleftMenu" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                    Práce
+                                <a class="nav-link dropdown-toggle" href="#" id="dropleftMenu" role="button"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Fotky
                                 </a>
                                 <div class="dropdown-menu" aria-labelledby="dropleftMenu">
-                                    <a class="dropdown-item" href="home.html">Fotky</a>
-                                    <a class="dropdown-item" href="video.html">Video</a>
+                                    <a class="dropdown-item filter-btn" data-filter="all" href="#">Vše</a>
+                                    <a class="dropdown-item filter-btn" data-filter="art" href="#">Umělecké</a>
+                                    <a class="dropdown-item filter-btn" data-filter="cover" href="#">Hudba</a>
+                                    <a class="dropdown-item filter-btn" data-filter="concert" href="#">Koncerty</a>
+                                    <a class="dropdown-item filter-btn" data-filter="peoples" href="#">Lidé</a>
                                 </div>
                             </li>
-                            <li class="nav-item"><a class="nav-link" href="about.html">O mě</a></li>
+                            <li class="nav-item"><a class="nav-link" href="video.html">Video</a></li>
+                            <li class="nav-item"><span class="nav-link" aria-disabled="true">O.mě</span></li>
                             <li class="nav-item"><a class="nav-link" href="contact.html">Kontakty</a></li>
                         </ul>
                     </div>
                 </nav>
             </header>
-            <div>
-                <p></p>
-            </div>
         </div>
-        <div class="col-md-8">
+
+        <!---->
+        <div class="col-md-7 mt-5">
             <div class="container mt-5 ml-5">
                 <div class="row">
+
                     <div class="panel col-md-12">
-                        <a class="project-cover" href="gallery/1.html">
+                        <a class="project-cover" data-category="art" href="gallery/collapse.html">
                             <div class="cover-content-container">
                                 <div class="cover-image-wrap">
                                     <div class="cover-image">
-                                        <img class="cover__img" src="img/covers/Untitled-2.jpg" alt="Panel 1">
+                                        <img class="cover__img" src="gallery/collapse/3.jpg" alt="Panel 15">
                                     </div>
                                 </div>
                                 <div class="details-wrap">
                                     <div class="details">
                                         <div class="details-inner">
-                                            <div class="title preserve-whitespace">SMRT SLUNCE. PRÁZDNÁ MÍSTA
+                                            <div class="title preserve-whitespace">Collapse
                                             </div>
-                                            <div class="date">2024</div>
+                                            <div class="date">2026</div>
                                         </div>
                                     </div>
                                 </div>
@@ -65,18 +80,19 @@
                     </div>
 
                     <div class="panel col-md-12">
-                        <a class="project-cover" href="/detail2" onclick="showDetails('detail2')">
+                        <a class="project-cover" data-category="art" href="gallery/muzzle.html">
                             <div class="cover-content-container">
                                 <div class="cover-image-wrap">
                                     <div class="cover-image">
-                                        <img class="cover__img" src="img/covers/DSC06998.jpg" alt="Panel 2">
+                                        <img class="cover__img" src="gallery/IG/9.webp" alt="Panel 14">
                                     </div>
                                 </div>
                                 <div class="details-wrap">
                                     <div class="details">
                                         <div class="details-inner">
-                                            <div class="title preserve-whitespace">Okulus</div>
-                                            <div class="date">2023</div>
+                                            <div class="title preserve-whitespace">Muzzle
+                                            </div>
+                                            <div class="date">2026</div>
                                         </div>
                                     </div>
                                 </div>
@@ -84,19 +100,20 @@
                         </a>
                     </div>
 
-                    <div class="panel col-md-12 mt-3">
-                        <a class="project-cover" href="/detail3" onclick="showDetails('detail3')">
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/buzz.html">
                             <div class="cover-content-container">
                                 <div class="cover-image-wrap">
                                     <div class="cover-image">
-                                        <img class="cover__img" src="img/DSC00430.jpg" alt="Panel 3">
+                                        <img class="cover__img" src="gallery/buzzcut/1 (5).webp" alt="Panel 13">
                                     </div>
                                 </div>
                                 <div class="details-wrap">
                                     <div class="details">
                                         <div class="details-inner">
-                                            <div class="title preserve-whitespace">Krnovské muzikální slavnosti</div>
-                                            <div class="date">2023</div>
+                                            <div class="title preserve-whitespace">Buzzcut
+                                            </div>
+                                            <div class="date">2026</div>
                                         </div>
                                     </div>
                                 </div>
@@ -104,19 +121,20 @@
                         </a>
                     </div>
 
-                    <div class="panel col-md-12 mt-3">
-                        <a class="project-cover" href="/detail3" onclick="showDetails('detail3')">
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/thraxxx.html">
                             <div class="cover-content-container">
                                 <div class="cover-image-wrap">
                                     <div class="cover-image">
-                                        <img class="cover__img" src="img/DSC02707.jpg" alt="Panel 3">
+                                        <img class="cover__img" src="gallery/Thraxxx/1 (9).webp" alt="Panel 12">
                                     </div>
                                 </div>
                                 <div class="details-wrap">
                                     <div class="details">
                                         <div class="details-inner">
-                                            <div class="title preserve-whitespace">Gymplbands</div>
-                                            <div class="date">2023</div>
+                                            <div class="title preserve-whitespace">Thraxxx
+                                            </div>
+                                            <div class="date">2026</div>
                                         </div>
                                     </div>
                                 </div>
@@ -124,25 +142,237 @@
                         </a>
                     </div>
 
-                    <div class="panel col-md-12 mt-3">
-                        <a class="project-cover" href="/detail3" onclick="showDetails('detail3')">
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/aqarko.html">
                             <div class="cover-content-container">
                                 <div class="cover-image-wrap">
                                     <div class="cover-image">
-                                        <img class="cover__img" src="img/DSC04560.jpg" alt="Panel 3">
+                                        <img class="cover__img" src="gallery/Aqarko/3.webp" alt="Panel 11">
                                     </div>
                                 </div>
                                 <div class="details-wrap">
                                     <div class="details">
                                         <div class="details-inner">
-                                            <div class="title preserve-whitespace">Název Panelu 3</div>
-                                            <div class="date">2024</div>
+                                            <div class="title preserve-whitespace">Aqarko
+                                            </div>
+                                            <div class="date">2026</div>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                         </a>
                     </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/apple.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/apple.webp" alt="Panel 10">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">Apple
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="peoples" href="gallery/aerialhoop.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/aerial.webp" alt="Panel 9">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">AerialHoop
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="cover" href="gallery/trinssound.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/trincover.webp" alt="Panel 8">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">Trinssound - Album cover
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/spirit.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img blur" src="img/covers/spirit.webp" alt="Panel 7">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">Spirit
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/textmapping.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/textm.webp" alt="Panel 6">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">Textmapping
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/kitten.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/TLF0769.webp" alt="Panel 5">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">Kitten Murderer
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="cover" href="gallery/sleep.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/sleep.webp" alt="Panel 4">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">sleep - Album cover
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/1.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="gallery/war-is-not-over/1(7).webp" alt="Panel 3">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">War Is Not Over
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="cover" href="gallery/baggage.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/4.webp" alt="Panel 2">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">MyBaggage - Song cover
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="panel col-md-12">
+                        <a class="project-cover" data-category="art" href="gallery/puda.html">
+                            <div class="cover-content-container">
+                                <div class="cover-image-wrap">
+                                    <div class="cover-image">
+                                        <img class="cover__img" src="img/covers/Untitled-2.webp" alt="Panel 1">
+                                    </div>
+                                </div>
+                                <div class="details-wrap">
+                                    <div class="details">
+                                        <div class="details-inner">
+                                            <div class="title preserve-whitespace">Ghost
+                                            </div>
+                                            <div class="date">2025</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <br>
                 </div>
             </div>
         </div>
@@ -156,6 +386,55 @@
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
     <script src="js/script.js"></script>
+    <script>
+        (function () {
+            const intro = document.getElementById("intro-screen");
+
+            // If element does not exist, abort safely
+            if (!intro) return;
+
+            // Skip intro if already shown this session
+            if (sessionStorage.getItem("introShown") === "true") {
+                intro.style.display = "none";
+                return;
+            }
+
+            // Mark as shown
+            sessionStorage.setItem("introShown", "true");
+
+            // Prevent scroll during intro
+            document.documentElement.style.overflow = "hidden";
+
+            // ALWAYS remove intro after timeout (failsafe)
+            setTimeout(() => {
+                intro.style.opacity = "0";
+
+                setTimeout(() => {
+                    intro.style.display = "none";
+                    document.documentElement.style.overflow = "";
+                }, 800);
+            }, 1000);
+        })();
+    </script>
+    <script src="js/disable-image-actions.js"></script>
 </body>
+
+<script>
+    document.querySelectorAll(".filter-btn").forEach(button => {
+        button.addEventListener("click", function (e) {
+            e.preventDefault();
+            const filter = this.getAttribute("data-filter");
+
+            document.querySelectorAll(".project-cover").forEach(project => {
+                if (filter === "all" || project.getAttribute("data-category") === filter) {
+                    project.style.display = "flex"; // show
+                } else {
+                    project.style.display = "none"; // hide
+                }
+            });
+        });
+    });
+</script>
+
 
 </html>

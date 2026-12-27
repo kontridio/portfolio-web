@@ -3,7 +3,7 @@
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
-    background-image: url('../img/welcome.jpg'); /* cesta k vašemu obrázku */
+    background-image: url('../img/welcome.webp'); /* cesta k vašemu obrázku */
     background-size: cover; /* přizpůsobí obrázek tak, aby pokryl celou stránku */
     background-position: center; /* zarovná obrázek na střed */
     background-repeat: no-repeat; /* zabrání opakování obrázku */
